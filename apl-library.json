@@ -1,0 +1,20 @@
+{
+  "name": "pysealer",
+  "package": "pysealer",
+  "version": "1.0.0",
+  "title": "مكتبة pysealer للغة APL",
+  "description": "مكتبة pysealer للغة APL. كلمات عربية للغة APL تلف حزمة pysealer.",
+  "entry": "pysealer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysealer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysealer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysealer"
+}
